@@ -78,6 +78,9 @@ TricBar customizes the appearance of the Windows taskbar with Blur, Acrylic, Liq
 - Windows 10 (version 1809 or later) or Windows 11.
 - The **Light Liquid Glass** and **Dark Liquid Glass** modes require Windows 11 22H2 or later. On earlier versions, the app uses Acrylic as an alternative.
 
+## RAM Usage
+In tests, the TricBar.exe executable uses between 0.2–1.6 MB of RAM; within Explorer, it uses less than 1 MB.
+
 ## Installation
 
 Download the installers from the **Releases** section on GitHub:
