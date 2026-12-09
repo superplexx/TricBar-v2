@@ -16,6 +16,9 @@ O TricBar personaliza a aparência da barra de tarefas do Windows com efeitos Bl
 - Windows 10 (versão mínima 1809) ou Windows 11.
 - Os modos **Light Liquid Glass** e **Dark Liquid Glass** requerem Windows 11 22H2 ou posterior. Em versões anteriores, o app usa Acrylic como alternativa
 
+## Uso de RAM
+Em testes, o executável TricBar.exe usa entre 0,2-1,6 MBs de RAM, no Explorer cerca de menos de 1 MB.
+
 ## Instalação
 
 Baixe os instaladores na seção **Releases** do GitHub:
